@@ -58,7 +58,7 @@ sha1 = "0.10.6"
 sha2 = "0.10.8"
 signature = "2.2.0"
 thiserror = "1.0.65"
-time = { version = "0.3.36", features = [
+time = { version = "0.3.47", features = [
     "macros",
     "formatting",
     "parsing",
